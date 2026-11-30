@@ -1,8 +1,8 @@
 # Hi, I'm Enrique Carrillo
 
-I'm a second-year Computer Science student with a Mechanical Engineering minor at the University of Illinois at Chicago (UIC), where I'm also an active member of the ACM Student Group. I enjoy working at the intersection of software and physical hardware—building autonomous navigation systems, mapping tools, and real-time multiplayer games.
+Ever since I was a kid, watching lines of code control physical machines felt like magic and that is what pushed me to study Computer Science with a Mechanical Engineering minor at the University of Illinois at Chicago (UIC). Today, I love solving technical problems, whether that means getting an autonomous robot to map a room cleanly, building real-time multiplayer browser games, or working on cross-platform apps at hackathons like NASA Space Apps.
 
-Right now, I'm focused on sharpening my systems programming and robotics skills while looking for software engineering or robotics/systems internships in Chicago. Feel free to explore my featured projects below or reach out if you'd like to connect.
+Outside of class, I'm an active member of UIC's ACM Student Group and spend my time sharpening my skills in C++, Python, ROS, and Linux. Right now, I'm looking for software engineering, robotics, or systems internships in Chicago where I can build practical tools that bridge software and hardware. Feel free to explore my featured projects below or reach out if you'd like to connect!
 
 ## Technical Skills
 
@@ -19,4 +19,3 @@ Right now, I'm focused on sharpening my systems programming and robotics skills 
 
 - **LinkedIn:** [linkedin.com/in/enrique-alejandro-carrillo](https://www.linkedin.com/in/enrique-alejandro-carrillo)
 - **Email:** ecarr41@uic.edu
-
